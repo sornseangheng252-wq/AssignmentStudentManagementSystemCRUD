@@ -1,0 +1,10 @@
+.container{
+     padding: 150px;
+     background-color: aqua;
+}
+.container-fluid{
+     background-color: blue;
+     padding: 150px;
+     height: 100px;
+     
+}

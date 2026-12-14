@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Student Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container mt-4">
+      <div class="card">
+        <div class="card-header">
+          <h1>Student Management System</h1>
+        </div>
+
+        <div class="card-body">
+          <div class="mb-3">
+            <label for="studentId" class="form-label"> Student ID </label>
+
+            <input
+              type="text"
+              id="studentId"
+              class="form-control"
+              placeholder="Enter student's ID"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="studentName" class="form-label"> Student Name </label>
+
+            <input
+              type="text"
+              id="studentName"
+              class="form-control"
+              placeholder="Enter student's name"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="studentAge" class="form-label"> Student Age </label>
+
+            <input
+              type="number"
+              id="studentAge"
+              class="form-control"
+              placeholder="Enter student's age"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="studentGender" class="form-label"> Gender </label>
+
+            <select id="studentGender" class="form-select">
+              <option value="" selected disabled>Select Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+          </div>
+
+          <!-- table data -->
+          <hr class="my-4" />
+
+          <h4 class="mb-3">Student List</h4>
+
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover table-striped">
+              <thead class="table-dark">
+                <tr>
+                  <th>Student ID</th>
+                  <th>Student Name</th>
+                  <th>Age</th>
+                  <th>Gender</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+
+              <tbody id="studentTable">
+                <!-- Read data from Js  -->
+              </tbody>
+            </table>
+          </div>
+          <button type="button" id="addStudentBtn" class="btn btn-success">Add Student</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
